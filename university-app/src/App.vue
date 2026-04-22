@@ -122,7 +122,7 @@ export default {
     <input v-model="newTeacherSubject" placeholder="Предмет">
 
     <select v-model.number="newTeacherUniversityId">
-      <option disabled value="null">Choose University</option>
+      <option disabled value="null">Выберите университет</option>
       <option v-for="u in universities" :key="u.id" :value="u.id">
         {{u.name}}
       </option>
@@ -149,7 +149,7 @@ export default {
     <input v-model="newStudentGroup" placeholder="Группа">
 
     <select v-model.number="newStudentUniversityId">
-      <option disabled value="null">Choose University</option>
+      <option disabled value="null">Выберите университет</option>
       <option v-for="u in universities" :key="u.id" :value="u.id">
         {{u.name}}
       </option>
